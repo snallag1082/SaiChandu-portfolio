@@ -1,0 +1,16 @@
+body{font-family:Arial;margin:0;background:#f2f2f2;color:#111;transition:0.3s;}
+.dark{background:#111;color:white;}
+header{text-align:center;padding:40px;}
+.btn{display:inline-block;margin-top:15px;background:#111;color:white;padding:10px 20px;border-radius:8px;text-decoration:none;}
+.dark .btn{background:white;color:black;}
+#about{display:flex;gap:20px;padding:40px;align-items:center;}
+.pfp{width:180px;height:180px;border-radius:50%;}
+#projects,#contact{padding:40px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.2);transition:0.3s;}
+.card:hover{transform:scale(1.05);}
+.dark .card{background:#222;color:white;}
+footer{text-align:center;padding:20px;margin-top:40px;background:#222;color:white;}
+#toggleMode{position:fixed;top:10px;right:10px;padding:10px 15px;border:none;border-radius:8px;background:#222;color:white;cursor:pointer;}
+.fade{opacity:0;transform:translateY(20px);transition:1s ease;}
+.fade.show{opacity:1;transform:translateY(0);}
